@@ -1,0 +1,44 @@
+{% extends 'base.html' %}
+{% block titulo %}SISTEMA ESCOLAR Mi Escuelita - Inicio{% endblock %}
+{% block cuerpo %}
+    {% include 'header.html' %}
+    
+    <main class="container py-5">
+        
+        <h1>¡Bienvenido al Sistema Escolar Mi Escuelita!</h1>
+        <h2>Plataforma Oficial de la Institución</h2>
+        
+        <p> 
+            En el Sistema Escolar Mi Escuelita, nuestra misión es facilitar la comunicación entre alumnos, 
+            docentes y padres de familia, y optimizar la gestión de los procesos educativos.
+        </p>
+        
+        <hr class="my-4">
+
+        <h3>📢 Avisos Importantes del Día</h3>
+        <ul class="list-unstyled mb-4">
+            <li>
+                **Entrega de Calificaciones:** Los reportes del segundo trimestre estarán disponibles a partir del **15 de noviembre**.
+            </li>
+            <li>
+                **Próximo Feriado:** No habrá clases el **20 de noviembre** por conmemoración nacional.
+            </li>
+            <li>
+                **Horario de Secretaría:** Lunes a Viernes de 8:00 AM a 4:00 PM.
+            </li>
+        </ul>
+
+        <h3>📅 Eventos Destacados</h3>
+        <p>
+            Próxima Reunión de Padres de Familia: **Lunes 10 de Noviembre** a las 6:00 PM en el auditorio.
+        </p>
+
+        <blockquote class="blockquote mt-5">
+            <p>Trabajando juntos por la excelencia educativa.</p>
+            <footer class="blockquote-footer">Dirección General</footer>
+        </blockquote>
+        
+    </main>
+
+    {% include 'footer.html' %}
+{% endblock cuerpo %}
